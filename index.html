@@ -1,1 +1,69 @@
 
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading AI - Signals Dashboard</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090e1b;color:#fff;font-family:Arial,sans-serif;padding:20px}
+main{max-width:650px;margin:auto}
+h1{text-align:center;color:#55d6be;letter-spacing:2px}
+.subtitle{text-align:center;color:#8d9bb3}
+.card{background:#151f32;border:1px solid #293750;border-radius:16px;padding:20px;margin:18px 0}
+h3{margin-top:0;color:#55d6be}
+.stat{display:flex;justify-content:space-between;gap:10px;margin:15px 0}
+.muted{color:#9eabc0}
+.status{color:#f2c66d}
+.signal{text-align:center;padding:20px;background:#10192a;border-radius:12px}
+.signal h2{font-size:25px;color:#55d6be}
+button{width:100%;padding:15px;background:#55d6be;color:#07151a;border:0;border-radius:10px;font-weight:bold;font-size:16px}
+footer{text-align:center;color:#7f8ba0;font-size:12px;padding:15px}
+</style>
+</head>
+<body>
+<main>
+<h1>TRADING AI</h1>
+<p class="subtitle">PRIVATE SIGNALS DASHBOARD</p>
+
+<div class="card">
+<h3>System Status</h3>
+<div class="stat"><span>Platform</span><b>Pocket Option</b></div>
+<div class="stat"><span>Mode</span><b class="status">DEMO</b></div>
+<div class="stat"><span>Strategy</span><b>EMA 9/21 + RSI + ADX</b></div>
+<div class="stat"><span>Timeframe</span><b>M15 / M5</b></div>
+<div class="stat"><span>OTC</span><b>DISABLED</b></div>
+</div>
+
+<div class="card">
+<h3>Signal Center</h3>
+<div class="signal">
+<p class="muted">CURRENT SIGNAL</p>
+<h2 id="signal">WAITING</h2>
+<p id="market">Market data not connected</p>
+<p id="accuracy">Verified accuracy: Not available</p>
+</div>
+<button onclick="alert('Live market data is not connected. No trading signal has been generated.')">
+CHECK MARKET
+</button>
+</div>
+
+<div class="card">
+<h3>Risk Management</h3>
+<div class="stat"><span>Martingale</span><b>OFF</b></div>
+<div class="stat"><span>Maximum signals/day</span><b>4</b></div>
+<div class="stat"><span>Minimum target</span><b>90% verified accuracy</b></div>
+<div class="stat"><span>Automatic trading</span><b>OFF</b></div>
+</div>
+
+<div class="card">
+<h3>Signal History</h3>
+<p class="muted">No verified trades recorded yet.</p>
+</div>
+
+<footer>TRADING AI • DEMO VERSION • 2026</footer>
+</main>
+</body>
+</html>
+
