@@ -1,1 +1,47 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trading AI Dashboard</title>
+<style>
+body{margin:0;background:#0b1020;color:white;font-family:Arial;padding:20px}
+main{max-width:600px;margin:auto}
+h1{text-align:center;color:#55d6be}
+.card{background:#172239;padding:20px;border-radius:15px;margin:16px 0}
+p{color:#b5c2d6}
+.stat{display:flex;justify-content:space-between;margin:15px 0}
+.status{color:#f5c66a}
+button{width:100%;padding:14px;background:#55d6be;border:0;border-radius:9px;font-weight:bold}
+</style>
+</head>
+<body>
+<main>
+<h1>TRADING AI</h1>
+<p style="text-align:center">PRIVATE SIGNALS DASHBOARD</p>
+<div class="card">
+<h3>System status</h3>
+<div class="stat"><span>Mode</span><b class="status">DEMO</b></div>
+<div class="stat"><span>Strategy</span><b>EMA 9/21</b></div>
+<div class="stat"><span>Timeframe</span><b>M15 / M5</b></div>
+<div class="stat"><span>OTC</span><b>OFF</b></div>
+</div>
+<div class="card">
+<h3>Signal center</h3>
+<h2 id="signal">WAITING</h2>
+<p id="pair">No market data connected</p>
+<p>No verified accuracy available yet.</p>
+<button onclick="alert('Live market data is not connected yet.')">CHECK MARKET</button>
+</div>
+<div class="card">
+<h3>Risk management</h3>
+<div class="stat"><span>Martingale</span><b>OFF</b></div>
+<div class="stat"><span>Maximum signals</span><b>4 / day</b></div>
+<div class="stat"><span>Target accuracy</span><b>90%+</b></div>
+</div>
+<p style="text-align:center">Trading AI • Demo Version</p>
+</main>
+</body>
+</html>
